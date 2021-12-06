@@ -16,7 +16,19 @@ Next, if you want to do anything related to code, like custom items, hats, or en
 
 Lastly, if you're going to be messing with multiple mods at a time, you might need to get a custom launcher for GZDOOM. There are PLENTY to good choices to choose from out there, but the one that I use is called [ZDL 3-1.1](https://github.com/lcferrum/qzdl/releases/tag/3-1.1).
 
-Hopefully this will be all you need to get started on tinkering with Box Party. To learn stuff about Box Party _specifically,_ check out the Links section below.
+Hopefully this will be all you need to get started on tinkering with Box Party. To learn stuff about Box Party _specifically,_ check out the **Links** section below.
 
 ***
 # Links
+
+[**-Game Mechanics:**](https://github.com/idiotbitz/box-party-demo/wiki/Game-Mechanics)
+
+This will show you all of the mechanics in Box Party, how they work, how they are used, and how to get custom stuff to work with it.
+
+[**-Developing Mods:**](https://github.com/idiotbitz/box-party-demo/wiki/Developing-Mods)
+
+This page should give you most of what you need to know about making custom content for Box Party.
+
+[**-Troubleshooting:**](https://github.com/idiotbitz/box-party-demo/wiki/Troubleshooting)
+
+Here, you'll (hopefully) find solutions to common problems you may have in Box Party, or when modding Box Party.
