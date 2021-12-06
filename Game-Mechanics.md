@@ -1,0 +1,1 @@
+this page will be used to explain Box Party's various game mechanics and how to integrate custom content into said mechanics.
