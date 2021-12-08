@@ -39,7 +39,7 @@ _**BIG DISCLAIMER HERE: Although I've done my best to mitigate this, Box Party i
 
 With that being said, if you're still interested in modding, or just wanna learn about the inner workings of the game, here's some stuff to help you out:
 
-[**-Getting Started:**](Modding-Box-Party:-Getting-Started)
+[**-Getting Started:**](Getting-Started:-Modding)
 
 Here is (hopefully) all you will need to get started on making mods for Box Party.
 
