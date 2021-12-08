@@ -18,11 +18,11 @@ There are a lot of good launchers out there, but the one that I personally use i
 
 That's it! That should be all you need to play your favorite mods for Box Party. 
 
-[**-Troubleshooting:**](https://github.com/idiotbitz/box-party-demo/wiki/Troubleshooting)
+[**-Troubleshooting:**](Troubleshooting)
 
 Here, you'll (hopefully) find solutions to common problems you may have when playing Box Party, or playing with mods.
 
-[**-Game Mechanics:**](https://github.com/idiotbitz/box-party-demo/wiki/Game-Mechanics)
+[**-Game Mechanics:**](Game-Mechanics)
 
 This will show you the important mechanics in Box Party, how they are used, and how modders can interact with it.
 
@@ -39,10 +39,10 @@ _**BIG DISCLAIMER HERE: Although I've done my best to mitigate this, Box Party i
 
 With that being said, if you're still interested in modding, or just wanna learn about the inner workings of the game, here's some stuff to help you out:
 
-[**-Getting Started:**](https://github.com/idiotbitz/box-party-demo/wiki/Modding-Box-Party:-Getting-Started)
+[**-Getting Started:**](Modding-Box-Party:-Getting-Started)
 
 Here is (hopefully) all you will need to get started on making mods for Box Party.
 
-[**-Developing Mods:**](https://github.com/idiotbitz/box-party-demo/wiki/Developing-Mods)
+[**-Developing Mods:**](Developing-Mods)
 
 This page should give you most of what you need to know about making custom content for Box Party.
