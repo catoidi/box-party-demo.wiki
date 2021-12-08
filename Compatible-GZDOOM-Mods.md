@@ -1,0 +1,1 @@
+Here's a list of mods for GZDOOM that weren't designed for Box Party, but still work in Box Party regardless.
