@@ -26,9 +26,11 @@ Here, you'll (hopefully) find solutions to common problems you may have when pla
 
 This will show you the important mechanics in Box Party, how they are used, and how modders can interact with it.
 
-[**-Compatible DOOM 2 Mods:**](h)
+[**-Compatible GZDOOM Mods:**](h)
 
-_**Keep in mind that almost all DOOM or DOOM 2 mods are not going to work in Box Party.**_ This is simply a list showing off some mods that I know work just fine in Box Party, or even have native support for the mod built into Box Party.
+_**Keep in mind that almost all DOOM or DOOM 2 mods are not going to work in Box Party.**_ 
+
+This is a list of mods that weren't made for Box Party, but are still compatible with it or even have native support for the mod built into Box Party.
 
 ***
 # Modding Box Party
