@@ -26,7 +26,7 @@ Here, you'll (hopefully) find solutions to common problems you may have when pla
 
 This will show you the important mechanics in Box Party, how they are used, and how modders can interact with it.
 
-[**-Compatible GZDOOM Mods:**](h)
+[**-Compatible GZDOOM Mods:**](Compatible-GZDOOM-Mods)
 
 _**Keep in mind that almost all DOOM or DOOM 2 mods are not going to work in Box Party.**_ 
 
