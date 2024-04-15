@@ -3,7 +3,7 @@ Welcome to the Box Party Wiki. Here, you can find information for game mechanics
 ![image of a fruit puncher wearing a hard hat and carrying a wrench.](https://i.imgur.com/CuEfshc.png)
 
 ***
-_**WARNING: This wiki is currently very unfinished! More information will be added to this over time.**_
+_**WARNING: This wiki is currently very barebores, and hasn't been worked on since 2022!**_
 ***
 _**DISCLAIMER: Take anything I say in this with a grain of salt. Things are bound to change as time passes, and I am bound to make mistakes here and there.**_
 ***
